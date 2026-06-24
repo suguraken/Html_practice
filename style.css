@@ -76,4 +76,47 @@ button {
 /* Эффект при наведении на кнопку */
 button:hover {
     background-color: #00ced1; /* Кнопка становится чуть ярче */
+
+}
+/* Включаем Flexbox для сетки товаров */
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;         /* Разрешаем перенос на новую строку */
+    gap: 20px;               /* Расстояние между карточками */
+    margin-bottom: 40px;
+}
+
+/* Стили для отдельной карточки товара */
+.product-card {
+    background-color: #ffffff; /* Белый фон карточки выделяется на бежевом сайте */
+    border: 1px solid #d3cfc5;
+    border-radius: 6px;
+    padding: 20px;
+    flex: 1;                 /* Карточки будут делить пространство поровну */
+    min-width: 220px;        /* Но не станут уже 220px (сработает перенос) */
+    text-align: center;      /* Выравниваем текст по центру */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02); /* Легкая, почти незаметная тень */
+}
+
+/* Стили для цены */
+.price {
+    font-weight: bold;
+    color: #1a1a1a;
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+/* Превращаем ссылку в карточке в аккуратную маленькую кнопку */
+.btn-link {
+    display: inline-block;
+    background-color: #2b2b2b; /* Графитовая кнопка для минимализма */
+    color: #ffffff !important; /* Принудительно белый текст */
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.btn-link:hover {
+    background-color: #008b8b; /* При наведении становится бирюзовой */
+    text-decoration: none;
 }
